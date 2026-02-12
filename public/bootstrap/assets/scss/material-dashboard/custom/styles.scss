@@ -1,0 +1,8 @@
+select option {
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+
+.dark-version .card p, .dark-version .swal2-popup p, .dark-version .dropdown .dropdown-menu p, .dark-version .kanban-board p {
+  color: #fff !important;
+}
